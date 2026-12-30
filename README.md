@@ -1,15 +1,16 @@
-# ![Nyx Pulse](media/masthead.png)
+![Nyx Pulse banner](media/masthead.png)
 
-<p align="center">
-  <strong>Nyx Pulse brings PC, NAS and AI monitoring to your Windows desktop.</strong><br>
-  Mix CPU dials and memory graphs with side-by-side ChatGPT and Claude usage meters.
-</p>
+# Nyx Pulse
+
+Nyx Pulse is an open-source desktop monitor for Windows 10 and 11 x64. Mix CPU dials, memory graphs and GPU readings on one board, or move individual widgets across displays. Local monitoring works without a Pulse account.
+
+- **[AI usage](#ai-widgets)** · Track ChatGPT and Claude plan limits and reset times through your signed-in Codex and Claude Code clients.
+- **[NAS and remote PCs](#connect-your-tools)** · Monitor up to four compatible computers or NAS devices over SSH.
 
 <p align="center">
   <a href="#quick-start"><strong>Get started</strong></a> &nbsp; · &nbsp;
-  <a href="#ai-widgets">AI widgets</a> &nbsp; · &nbsp;
+  <a href="#common-questions">FAQ</a> &nbsp; · &nbsp;
   <a href="#widget-gallery">Themes</a> &nbsp; · &nbsp;
-  <a href="#connect-your-tools">Integrations</a> &nbsp; · &nbsp;
   <a href="GUIDE.md">Guide</a> &nbsp; · &nbsp;
   <a href="CHANGELOG.md">Changes</a>
 </p>
@@ -37,13 +38,13 @@ Right-click any widget and open **Control Center → Cards**. Choose your readin
 
 ## AI widgets
 
-**Plan usage** shows how much of your ChatGPT and Claude allowances you've used and when each window resets. Enable alerts if you want a warning as you approach a limit.
+**Plan usage** shows how much of each allowance you've used and when it resets. Sign in to Codex for ChatGPT or Claude Code for Claude. You can enable either provider independently and set alerts as you approach a limit.
 
 ![Four gauges for ChatGPT and Claude usage, plus local model, GPU, NAS and disk readings. All data is simulated.](media/integrations.png)
 
 **AI workloads** shows GPU memory and board power where supported. Connect a local Ollama server to see which models are loaded. A loaded model can be idle.
 
-Open **Control Center → Integrations** to choose a provider. ChatGPT usage comes from your signed-in Codex client and Claude usage from Claude Code. Available windows vary by plan and client. Pulse doesn't need your password. [Review the setup steps](GUIDE.md#connect-your-own-services) before choosing **Test**. A test can contact a service even when monitoring is off, and an incompatible Claude Code client could consume a model turn.
+Choose a provider in **Control Center → Integrations**. Pulse uses your existing sign-in. Available usage windows vary by plan and client. [Review the setup steps](GUIDE.md#connect-your-own-services) before choosing **Test**. A test can contact a service even when monitoring is off, and an incompatible Claude Code client could consume a model turn.
 
 ## Make your own board
 
@@ -77,6 +78,27 @@ Local monitoring works without a Pulse account. Optional connections start off. 
 See the [connection guide](GUIDE.md#connect-your-own-services) and [privacy notes](PRIVACY.md) before enabling a service.
 
 ## Common questions
+
+<details>
+<summary><strong>Do I need an account to monitor my PC?</strong></summary>
+
+No. CPU, memory, GPU and disk widgets work without a Pulse account. Optional connections start off. You choose which services to enable in **Control Center → Integrations**.
+
+</details>
+
+<details>
+<summary><strong>Can I see ChatGPT and Claude usage side by side?</strong></summary>
+
+Yes. Sign in to Codex and Claude Code, then [set up both providers](GUIDE.md#connect-your-own-services). The gauges show plan usage and reset times when the clients report them. A missing reading means the data is unavailable, even if you are signed in.
+
+</details>
+
+<details>
+<summary><strong>Will Pulse work with my NAS or another computer?</strong></summary>
+
+Compatibility depends on SSH access and the system tools available on the device. Pulse supports Linux systems including compatible NAS devices, macOS and Windows. You need key-based SSH access from the PC running Pulse. Check the [device requirements and setup steps](GUIDE.md#monitor-a-computer-or-nas) before connecting.
+
+</details>
 
 <details>
 <summary><strong>Why does a sensor show a dash?</strong></summary>
