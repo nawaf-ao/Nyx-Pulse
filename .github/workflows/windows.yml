@@ -1,0 +1,30 @@
+name: Windows candidate checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build public packages and run offline checks
+        shell: pwsh
+        run: |
+          python -IB tools/release.py
+          if ($LASTEXITCODE) { throw "Public candidate checks failed" }
+      - name: Verify release checksums
+        shell: pwsh
+        run: |
+          $rows = Get-Content -LiteralPath build/release/SHA256SUMS
+          if ($rows.Count -ne 3) { throw "Unexpected package count" }
+          foreach ($line in $rows) {
+            if ($line -cnotmatch '^([a-f0-9]{64})  (NyxPulse-[0-9a-z.\-]+-(Setup\.exe|Portable\.zip|Source\.zip))$') {
+              throw "Malformed checksum"
+            }
+            if ((Get-FileHash -LiteralPath (Join-Path build/release $Matches[2])).Hash -ne $Matches[1]) {
+              throw "Checksum mismatch"
+            }
+          }

@@ -1,0 +1,5 @@
+# Keep approved file bytes identical on Windows and in release archives.
+* -text
+*.png binary
+*.gif binary
+*.ico binary
