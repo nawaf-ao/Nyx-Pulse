@@ -4,6 +4,7 @@
 
 Nyx Pulse is an open-source desktop monitor for Windows 10 and 11 x64. Mix CPU dials, memory graphs and GPU readings on one board, or move individual widgets across displays. Local monitoring works without a Pulse account.
 
+- **[System tray](#system-tray-monitoring)** · Keep live readings next to the Windows clock, even with the desktop widgets hidden.
 - **[AI usage](#ai-widgets)** · Track ChatGPT and Claude plan limits and reset times through your signed-in Codex and Claude Code clients.
 - **[NAS and remote PCs](#connect-your-tools)** · Monitor up to four compatible computers or NAS devices over SSH.
 
@@ -53,6 +54,21 @@ Choose a provider in **Control Center → Integrations**. Pulse uses your existi
 **Arrange the desktop.** Hold <kbd>Shift</kbd> and drag a card to reorder it. Turn on **Move widgets independently** to place one on another display. Hold <kbd>Ctrl</kbd> and scroll over a detached widget to resize it.
 
 **Investigate a spike.** <kbd>Alt</kbd> + click a grouped meter to expand its recent history. Click normally for details. Drive cards can show temperature and wear when your hardware reports them.
+
+## System tray monitoring
+
+Keep CPU, memory, network, GPU, VRAM and drive indicators next to the Windows clock. Hover over **↕** to see download and upload speeds. Click any icon for details.
+
+![Simulated Windows taskbar showing six Pulse icons. The pointer reveals network speeds, CPU usage and GPU usage.](media/tray.gif)
+
+<sub>Simulated readings · <a href="media/tray.png">View a still image</a></sub>
+
+In **Control Center → Cards**, use the **Tray** column to choose your icons.
+
+- **Tray only** · Turn off **Show desktop widgets** to clear your desktop.
+- **One icon** · Turn on **Combine tray indicators in one icon**. Click the **N** to open the overview.
+
+Select **Save changes**. If an icon is missing, check the **⌃** menu beside the clock.
 
 ## Widget gallery
 

@@ -11,7 +11,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "build" / "release"
 DOCS = set("README.md GUIDE.md LICENSE CHANGELOG.md PRIVACY.md TESTING.md ROADMAP.md NOTICES.md SECURITY.md CONTRIBUTING.md".split())
-MEDIA = {"media/" + n for n in "afterglow.png carbon.png hero.png integrations.png onyx.png pulse.gif masthead.png".split()}
+MEDIA = {"media/" + n for n in "afterglow.png carbon.png hero.png integrations.png onyx.png pulse.gif masthead.png tray.gif tray.png".split()}
 SRC = {"src/" + n + ".cs" for n in """
 Backdrop BoardOrder Connections ControlCenter DiskHealth DisplayLayout Edition Gauge Health Insights
 IntegrationPage IntegrationSettings InternetQuality Layouts LimitAlerts Links LocalAI Log Materials

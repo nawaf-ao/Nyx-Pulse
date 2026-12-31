@@ -79,6 +79,8 @@
 !/media/carbon.png
 !/media/onyx.png
 !/media/pulse.gif
+!/media/tray.gif
+!/media/tray.png
 !/.gitattributes
 !/tools/verify.ps1
 !/tools/media.sha256
