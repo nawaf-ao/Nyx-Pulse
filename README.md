@@ -2,8 +2,6 @@
 
 # Nyx Pulse
 
-Created and maintained by [@nawaf-ao](https://github.com/nawaf-ao).
-
 Nyx Pulse is an open-source desktop monitor for Windows 10 and 11 x64. Mix CPU dials, memory graphs and GPU readings on one board, or move individual widgets across displays. Local monitoring works without a Pulse account.
 
 - **[System tray](#system-tray-monitoring)** · Keep live readings next to the Windows clock, even with the desktop widgets hidden.
